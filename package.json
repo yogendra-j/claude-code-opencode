@@ -1,0 +1,35 @@
+{
+  "name": "claude-code-opencode",
+  "version": "0.1.0",
+  "description": "Use OpenCode as a Claude Code subagent via ACP (Agent Client Protocol)",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "claude-code-opencode": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest watch",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "claude-code",
+    "opencode",
+    "acp",
+    "agent-client-protocol",
+    "mcp",
+    "ai-agent"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
